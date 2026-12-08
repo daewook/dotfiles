@@ -10,3 +10,4 @@ alias gl="git log --graph --abbrev-commit --decorate --format=format:'%C(bold bl
 alias cpwd='pwd | tr -d "\n" | pbcopy; pwd'
 alias cdd='if [ -d ~/Desktop/git/dotfiles ]; then cd ~/Desktop/git/dotfiles; else cd ~/git/dotfiles; fi'
 alias syncdom="rsync -a --exclude '*.crdownload' ~/Desktop/dominion-recordings/ mini:dominion-recordings/"
+alias rp='realpath'
